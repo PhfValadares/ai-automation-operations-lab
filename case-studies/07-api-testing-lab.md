@@ -45,3 +45,7 @@ scripted assertions.
 - Run cases 3-5 in Postman/Insomnia and record screenshots of public
   test results following the screenshot policy.
 - Rewrite the same checks as a Python script with assertions.
+
+## Evidence
+
+![Evidence](../evidence/screenshots/07_api-test-results.png)

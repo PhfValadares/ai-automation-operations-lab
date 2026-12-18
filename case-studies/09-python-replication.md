@@ -49,3 +49,7 @@ python -m unittest test_triage -v
 
 - The safe default matters: unknown input must never trigger an alert.
 - Tests written from the rule table catch logic errors before real use.
+
+## Evidence
+
+![Evidence](../evidence/screenshots/09_python-test-output.png)

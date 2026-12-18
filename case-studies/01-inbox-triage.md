@@ -42,3 +42,7 @@ flowchart TD
 - Separating "interrupt me" from "inform me later" is the core design
   decision; everything else follows from it.
 - Rules must be written down, or priorities drift over time.
+
+## Evidence
+
+![Evidence](../evidence/screenshots/01_synthetic-evening-digest.png)

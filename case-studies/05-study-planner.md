@@ -28,3 +28,7 @@ for the same hours. Without a plan, urgent tasks crowd out important ones.
 
 - A plan that fits real available hours beats an ambitious plan that is
   abandoned in a week.
+
+## Evidence
+
+![Evidence](../evidence/screenshots/05_study-plan-sample.png)

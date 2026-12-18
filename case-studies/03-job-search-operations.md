@@ -37,3 +37,7 @@ projects, and tracking deadlines — while studying and working.
   traps in technical follow-up questions.
 - Reviewing your own portfolio as an outsider finds embarrassing issues
   early, when they are cheap to fix.
+
+## Evidence
+
+![Evidence](../evidence/screenshots/03_job-search-board.png)

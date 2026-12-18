@@ -31,3 +31,7 @@ pushy.
 - Tracking converts anxiety into a schedule: there is always a known next
   check date.
 - Approval gates protect relationships; automation prepares, humans send.
+
+## Evidence
+
+![Evidence](../evidence/screenshots/02_follow-up-timeline.png)

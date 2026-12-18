@@ -88,3 +88,7 @@ flowchart TD
 
 - Track which stories I actually open to refine the rubric.
 - Add a weekly one-line retrospective of the most impactful story.
+
+## Evidence
+
+![Evidence](../evidence/screenshots/06_news-briefing-sample.png)
