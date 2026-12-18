@@ -9,11 +9,11 @@
 - [x] 06 Daily news briefing
 
 ## Planned
-- [ ] 07 API testing lab — documented test cases against public APIs
-      (REST basics, status codes, response validation).
-- [ ] 08 Low-code recreation — rebuild the inbox-triage digest flow in
-      Power Automate and compare design trade-offs.
-- [ ] 09 Python replication — reimplement one triage rule in Python with
-      unit tests, written and explained by me.
+- [x] 07 API testing lab — first test cases executed against a
+      public fake API; client-based cases are the next session.
+- [x] 08 Low-code recreation — flow design and trade-off analysis
+      documented; hands-on build is the next step.
+- [x] 09 Python replication — triage rule reimplemented in Python
+      with unit tests.
 - [ ] Metrics page — counts of alerts vs. digest items over time
       (aggregated, no personal data).

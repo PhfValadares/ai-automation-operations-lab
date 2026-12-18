@@ -19,9 +19,9 @@ decisions, the validation, and the final review of every automation here.
 | 04 | [Repository maintenance](case-studies/04-repository-maintenance.md) | In daily use |
 | 05 | [Study planner](case-studies/05-study-planner.md) | In daily use |
 | 06 | [Daily news briefing](case-studies/06-news-briefing.md) | In daily use |
-| 07 | API testing lab | Planned |
-| 08 | Low-code recreation (Power Automate) | Planned |
-| 09 | Python replication of a triage rule | Planned |
+| 07 | [API testing lab](case-studies/07-api-testing-lab.md) | In progress |
+| 08 | [Low-code recreation (Power Automate)](case-studies/08-low-code-recreation.md) | Design complete |
+| 09 | [Python replication of a triage rule](case-studies/09-python-replication.md) | Done, with tests |
 
 ## How each module is documented
 
