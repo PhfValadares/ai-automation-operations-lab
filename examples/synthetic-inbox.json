@@ -1,0 +1,26 @@
+[
+  {
+    "sender": "recruiter@example.com",
+    "subject": "Interview invitation \u2014 IT internship",
+    "category": "interview",
+    "expected_action": "immediate_alert"
+  },
+  {
+    "sender": "alerts@jobboard.example",
+    "subject": "12 new jobs matching your profile",
+    "category": "automated_alert",
+    "expected_action": "group_in_digest"
+  },
+  {
+    "sender": "university@example.edu",
+    "subject": "Re-enrollment deadline approaching",
+    "category": "deadline",
+    "expected_action": "highlight_in_digest"
+  },
+  {
+    "sender": "newsletter@example.com",
+    "subject": "Weekly tech digest",
+    "category": "newsletter",
+    "expected_action": "brief_or_omit"
+  }
+]
