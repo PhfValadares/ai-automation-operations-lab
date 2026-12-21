@@ -1,5 +1,7 @@
 # Case Study 02 — Deadline and Follow-Up Tracking
 
+> Last verified: 2026-12-21
+
 > Based on a workflow in daily use since December 2026. Examples are
 > synthetic.
 
@@ -34,4 +36,4 @@ pushy.
 
 ## Evidence
 
-![Evidence](../evidence/screenshots/02_follow-up-timeline.png)
+![Synthetic recreation of a follow-up timeline](../evidence/screenshots/02_follow-up-timeline.png)
