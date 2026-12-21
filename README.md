@@ -24,6 +24,34 @@ decisions, the validation, and the final review of every automation here.
 | 09 | [Python replication of a triage rule](case-studies/09-python-replication.md) | Done, with tests |
 | 10 | [Multi-AI orchestration](case-studies/10-multi-ai-orchestration.md) | Design complete |
 
+## What this lab can do
+
+- **Triage an inbox by rules**: interview contacts alert immediately,
+  automated job alerts are grouped, and generic notices are checked
+  for applicability before alarming anyone.
+- **Track deadlines and expected replies**, with scheduled checks and
+  human-approved follow-ups.
+- **Run job-search operations**: grouped vacancy alerts, application
+  tracking, interview preparation, and profile maintenance.
+- **Maintain public repositories** to a professional standard:
+  READMEs, licenses, topics, and structure.
+- **Plan studies** around real course progress and deadlines.
+- **Brief the day** with up to three high-impact stories, selected by
+  explicit relevance criteria.
+
+In progress: API testing and Python replication with unit tests.
+Design complete, not yet built: a Power Automate recreation and a
+multi-AI orchestration architecture. The full capability map, with
+honest status per item, is in
+[docs/capabilities.md](docs/capabilities.md).
+
+## Skills demonstrated
+
+Process analysis, rule design, validation and correction loops,
+technical documentation, security/privacy awareness, basic software
+testing, and Git/GitHub workflow — each tied to a module above, with
+limitations stated instead of hidden.
+
 ## How each module is documented
 
 Every case study follows the same
@@ -54,9 +82,11 @@ See [roadmap.md](roadmap.md) for planned modules and improvements.
 ai-automation-operations-lab/
 |-- README.md                  <- project overview and module index
 |-- roadmap.md                 <- done vs. planned modules
+|-- CHANGELOG.md               <- notable changes, dated
 |-- .gitignore                 <- blocks secrets and private data
 |-- docs/
 |   |-- architecture.md        <- shared design principles + diagram
+|   |-- capabilities.md        <- capability map + skills index
 |   |-- evidence-standard.md   <- what counts as proof
 |   |-- security-and-privacy.md
 |   `-- screenshot-policy.md
@@ -66,7 +96,11 @@ ai-automation-operations-lab/
 |   |-- 03-job-search-operations.md
 |   |-- 04-repository-maintenance.md
 |   |-- 05-study-planner.md
-|   `-- 06-news-briefing.md
+|   |-- 06-news-briefing.md
+|   |-- 07-api-testing-lab.md
+|   |-- 08-low-code-recreation.md
+|   |-- 09-python-replication.md
+|   `-- 10-multi-ai-orchestration.md
 |-- guides/
 |   `-- reproduce-it-yourself.md  <- step-by-step for readers
 |-- templates/
