@@ -1,5 +1,7 @@
 # Case Study 08 — Low-Code Recreation (Power Automate)
 
+> Last verified: 2026-12-21
+
 > Design module. This documents how the inbox-triage digest (module 01)
 > would be rebuilt with Microsoft Power Automate. The flow design is
 > complete; hands-on build in a Microsoft 365 environment is the next

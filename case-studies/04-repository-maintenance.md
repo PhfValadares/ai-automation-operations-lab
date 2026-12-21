@@ -1,5 +1,7 @@
 # Case Study 04 — Repository Maintenance
 
+> Last verified: 2026-12-21
+
 > Based on real maintenance performed on my public repositories in
 > December 2026.
 

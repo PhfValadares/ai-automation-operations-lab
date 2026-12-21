@@ -8,7 +8,7 @@
 - [x] 05 Study planner
 - [x] 06 Daily news briefing
 
-## Planned
+## Completed after launch
 - [x] 07 API testing lab — first test cases executed against a
       public fake API; client-based cases are the next session.
 - [x] 08 Low-code recreation — flow design and trade-off analysis
@@ -18,5 +18,6 @@
 - [x] 10 Multi-AI orchestration — design documented (official APIs
       only, least-data routing, human approval); implementation with
       synthetic data is the next step.
+## Planned
 - [ ] Metrics page — counts of alerts vs. digest items over time
       (aggregated, no personal data).

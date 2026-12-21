@@ -1,5 +1,7 @@
 # Case Study 10 — Multi-AI Orchestration (Design)
 
+> Last verified: 2026-12-21
+
 > Design module. This documents how the automations in this lab would
 > be extended to consult more than one AI model through official APIs.
 > No API integration has been built yet, and no access to mobile AI

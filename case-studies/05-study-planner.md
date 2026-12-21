@@ -1,5 +1,7 @@
 # Case Study 05 — Study Planner
 
+> Last verified: 2026-12-21
+
 > Based on a workflow in daily use since December 2026. Examples are
 > synthetic.
 
@@ -31,4 +33,4 @@ for the same hours. Without a plan, urgent tasks crowd out important ones.
 
 ## Evidence
 
-![Evidence](../evidence/screenshots/05_study-plan-sample.png)
+![Synthetic recreation of a study plan](../evidence/screenshots/05_study-plan-sample.png)

@@ -1,5 +1,6 @@
 # Case Study 06 — Daily News Briefing
 
+> Last verified: 2026-12-21
 
 ## Problem
 
@@ -91,4 +92,4 @@ flowchart TD
 
 ## Evidence
 
-![Evidence](../evidence/screenshots/06_news-briefing-sample.png)
+![Synthetic recreation of a news briefing](../evidence/screenshots/06_news-briefing-sample.png)

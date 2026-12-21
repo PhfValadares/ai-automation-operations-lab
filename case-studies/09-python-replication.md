@@ -1,5 +1,7 @@
 # Case Study 09 — Python Replication of a Triage Rule
 
+> Last verified: 2026-12-21
+
 > Code module. A small Python program reimplements the core classification
 > rule from module 01, with unit tests. Written with AI assistance as a
 > study exercise; every line is meant to be read, understood, and
@@ -52,4 +54,4 @@ python -m unittest test_triage -v
 
 ## Evidence
 
-![Evidence](../evidence/screenshots/09_python-test-output.png)
+![Recreated summary of a real Python test run](../evidence/screenshots/09_python-test-output.png)
