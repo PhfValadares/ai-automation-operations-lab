@@ -1,5 +1,7 @@
 # Case Study 03 — Job-Search Operations
 
+> Last verified: 2026-12-21
+
 > Based on workflows used during a real internship selection process in
 > December 2026. Examples are synthetic; no employer-internal information
 > is included.
@@ -40,4 +42,4 @@ projects, and tracking deadlines — while studying and working.
 
 ## Evidence
 
-![Evidence](../evidence/screenshots/03_job-search-board.png)
+![Synthetic recreation of a job-search board](../evidence/screenshots/03_job-search-board.png)
