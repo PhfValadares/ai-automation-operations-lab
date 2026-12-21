@@ -1,5 +1,7 @@
 # Case Study 01 — Inbox Triage
 
+> Last verified: 2026-12-21
+
 > Based on a workflow in daily use since December 2026. Examples are
 > synthetic.
 
@@ -45,4 +47,4 @@ flowchart TD
 
 ## Evidence
 
-![Evidence](../evidence/screenshots/01_synthetic-evening-digest.png)
+![Synthetic recreation of an evening inbox digest](../evidence/screenshots/01_synthetic-evening-digest.png)
