@@ -15,5 +15,8 @@
       documented; hands-on build is the next step.
 - [x] 09 Python replication — triage rule reimplemented in Python
       with unit tests.
+- [x] 10 Multi-AI orchestration — design documented (official APIs
+      only, least-data routing, human approval); implementation with
+      synthetic data is the next step.
 - [ ] Metrics page — counts of alerts vs. digest items over time
       (aggregated, no personal data).
