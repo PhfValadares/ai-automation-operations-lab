@@ -1,5 +1,7 @@
 # Case Study 07 — API Testing Lab
 
+> Last verified: 2026-12-21
+
 > Hands-on study module. Tests were executed against JSONPlaceholder, a
 > free public fake REST API made for testing and prototyping. No real
 > data, no credentials, no production system involved.
@@ -48,4 +50,4 @@ scripted assertions.
 
 ## Evidence
 
-![Evidence](../evidence/screenshots/07_api-test-results.png)
+![Recreated summary of real public API test results](../evidence/screenshots/07_api-test-results.png)
