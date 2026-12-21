@@ -22,6 +22,7 @@ decisions, the validation, and the final review of every automation here.
 | 07 | [API testing lab](case-studies/07-api-testing-lab.md) | In progress |
 | 08 | [Low-code recreation (Power Automate)](case-studies/08-low-code-recreation.md) | Design complete |
 | 09 | [Python replication of a triage rule](case-studies/09-python-replication.md) | Done, with tests |
+| 10 | [Multi-AI orchestration](case-studies/10-multi-ai-orchestration.md) | Design complete |
 
 ## How each module is documented
 
